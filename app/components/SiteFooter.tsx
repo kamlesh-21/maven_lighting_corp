@@ -39,11 +39,9 @@ export default function SiteFooter() {
             <p>Hospitality<br />Commercial<br />Residential</p>
           </div>
         </div>
-
+        
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} Maven Decoratives</span>
-          <span>India</span>
-          <span>Design-led manufacturing development</span>
+          <span>© 2026 Maven Decoratives. All Rights Reserved. | GSTIN: 20AQMPK1866A1ZA | MSME (Udyam) Reg. No.: UDYAM-JH-04-0097789</span>
         </div>
       </div>
     </footer>
