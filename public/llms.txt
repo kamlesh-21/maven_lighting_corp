@@ -1,13 +1,11 @@
 
 # Maven Decoratives
 
-> Maven Decoratives is an India-based design-led decorative lighting development and sourcing studio. It develops bespoke decorative lighting for hospitality, commercial and residential projects, coordinating design intent, materials, technical development, specialist manufacturing, approvals and delivery.
+> Maven Decoratives is an India-based, engineering-led bespoke decorative lighting development and sourcing studio. It works with architects, interior designers, hospitality groups, developers and project teams to develop custom decorative lighting for hospitality, commercial and residential projects. Maven coordinates design intent, material selection, technical development, specialist manufacturing partners, project approvals and delivery.
 
 Maven works from reference images, sketches, architectural drawings, lighting schedules and BOQs. Its focus includes bespoke chandeliers, pendants, wall sconces, lamps and feature lighting.
 
-Maven coordinates with specialist manufacturing partners. It is a project-development and sourcing studio, not a factory or manufacturer claiming to produce every component in-house.
-
-For project enquiries, share a reference, drawing, BOQ or project requirement through the website contact form, WhatsApp or email.
+Maven is a project-development and sourcing studio that coordinates with specialist manufacturing partners. It does not claim to own a factory or manufacture every component in-house.
 
 ## Main Website
 
@@ -21,7 +19,7 @@ For project enquiries, share a reference, drawing, BOQ or project requirement th
 
 ## Maven Studio
 
-- [Maven Studio](https://mavendecoratives.com/studio): Technical and design articles about bespoke decorative lighting, materials, manufacturing, engineering and finish development.
+- [Maven Studio](https://mavendecoratives.com/studio): Technical and design articles about bespoke decorative lighting, materials, manufacturing, engineering, surface finishes and design development.
 
 ## Materials, Metals and Surface Engineering
 
@@ -29,7 +27,7 @@ For project enquiries, share a reference, drawing, BOQ or project requirement th
 - [Brass vs Kansa: Composition, Finishes and Material Selection for Interior Design](https://mavendecoratives.com/studio/brass-vs-kansa-interior-design): Comparison of brass and kansa, their composition, characteristics, finishes and suitability for interior applications.
 - [Why Brass and Bronze Change Colour: The Science of Patina, Corrosion and Surface Protection](https://mavendecoratives.com/studio/why-brass-bronze-change-colour): Natural oxidation, tarnishing, chemical patination, dezincification, fingerprints, humidity, sulphur compounds, chlorides, protective coatings, PVD, surface preparation, manufacturing controls and performance testing.
 - [Before You Polish That Brass: A Hotel Engineer's Guide to Tarnish, Patina and Corrosion](https://mavendecoratives.com/studio/before-you-polish-brass): Practical identification, cleaning, maintenance and restoration considerations for aged brass lamps, chandeliers and decorative metalwork.
-- [PVD vs Electroplating vs Lacquer: Choosing a Finish for Decorative Metalwork](https://mavendecoratives.com/studio/pvd-vs-electroplating-vs-lacquer): Comparison of decorative metal finishing systems, their processes, properties, limitations and selection considerations.
+- [Which Metal and Finish Should You Specify for Decorative Lighting?](https://mavendecoratives.com/studio/pvd-vs-electroplating-vs-lacquer): A practical guide to selecting brass, bronze, copper, stainless steel and aluminium, comparing PVD, electroplating and lacquer, understanding natural metal patina and finish ageing, and evaluating suitability across different environments, maintenance requirements and budgets.
 - [Inside a Metal Foundry: How Casting Works, from Pattern to Finished Component](https://mavendecoratives.com/studio/metal-casting-process-foundry): Metal casting workflow, patterns, moulds, pouring, finishing and the production of decorative metal components.
 
 ## Design Development and Manufacturing
@@ -49,5 +47,7 @@ For project enquiries, share a reference, drawing, BOQ or project requirement th
 Maven Studio articles provide technical and design information for architects, interior designers, consultants, procurement teams, contractors and manufacturers.
 
 Technical recommendations depend on the actual fixture, materials, manufacturing methods, installation conditions and applicable project requirements. Project-specific structural and electrical decisions should be verified by appropriately qualified professionals.
+
+Maven coordinates specialist manufacturing rather than claiming all manufacturing is performed in-house. Its technical content discusses materials, processes and manufacturing considerations to help project teams make informed decisions.
 
 Design references and historical designers mentioned on the website are included for educational and inspiration purposes. No affiliation, endorsement or authorship is implied.
